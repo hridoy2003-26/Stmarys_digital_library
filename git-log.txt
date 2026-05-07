@@ -1,0 +1,9 @@
+Suggested git commit log to reproduce in your own repository:
+1. Initial project structure and model classes
+2. Add SQLite database manager and schema creation
+3. Add repository CRUD operations for books, members, and borrowing
+4. Add validation and exception handling utilities
+5. Add console menu interface
+6. Add Swing GUI dashboard and tables
+7. Add advanced search, filtering, sorting, and overdue update feature
+8. Add README and report draft
